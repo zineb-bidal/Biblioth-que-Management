@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Bibliothèque</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2>📚 Ma Bibliothèque</h2>
+
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="livres.html">Livres</a></li>
+                <li><a href="ajouter.html">Ajouter un livre</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contact -->
+    <section class="contact">
+        <h1>Contactez-nous</h1>
+
+        <p>
+            Vous avez une question ou une suggestion ?
+            N'hésitez pas à nous contacter.
+        </p>
+
+        <form>
+
+            <label for="nom">Nom complet :</label>
+            <input type="text" id="nom"
+                   placeholder="Entrez votre nom" required>
+
+            <label for="email">Adresse email :</label>
+            <input type="email" id="email"
+                   placeholder="Entrez votre email" required>
+
+            <label for="sujet">Sujet :</label>
+            <input type="text" id="sujet"
+                   placeholder="Sujet du message" required>
+
+            <label for="message">Votre message :</label>
+            <textarea id="message" rows="5"
+                      placeholder="Écrivez votre message..."
+                      required></textarea>
+
+            <button type="submit">Envoyer</button>
+
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Bibliothèque Management</p>
+    </footer>
+
+</body>
+</html>
